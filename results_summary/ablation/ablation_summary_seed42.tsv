@@ -1,0 +1,12 @@
+run	modalities	fusion_type	lambda_contrast	lambda_pathway	best_corr	best_epoch	modules
+abl_e300_mean_fusion	ALL	mean	0.5	0.1	0.9479437470436096	297	0
+abl_e300_no_contrast	ALL	transformer	0.0	0.1	0.9128492474555968	299	1
+abl_e300_imp_only	ALL	transformer	0.0	0.0	0.9061464071273804	295	2
+abl_e300_full	ALL	transformer	0.5	0.1	0.8846634030342102	294	1
+abl_e300_seq	sequence	transformer	0.5	0.1	0.8738710880279541	296	1
+abl_e300_no_pathway	ALL	transformer	0.5	0.0	0.8725304007530212	299	1
+abl_e300_seq_struct	sequence,structure	transformer	0.5	0.1	0.8672780990600586	299	1
+abl_e300_seq_network	sequence,network	transformer	0.5	0.1	0.8449705243110657	296	1
+abl_e300_struct_network	structure,network	transformer	0.5	0.1	0.8237279057502747	296	2
+abl_e300_network	network	transformer	0.5	0.1	0.7998443841934204	296	1
+abl_e300_structure	structure	transformer	0.5	0.1	0.6244077682495117	299	0

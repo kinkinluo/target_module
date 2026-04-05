@@ -1,0 +1,889 @@
+RNA5-8SN5
+RNA18SN5
+RNA28SN5
+RNA5S1
+RNA5S2
+RNA5S3
+RNA5S4
+RNA5S5
+RNA5S6
+RNA5S7
+RNA5S8
+RNA5S9
+RNA5S10
+RNA5S11
+RNA5S12
+RNA5S13
+RNA5S14
+RNA5S15
+RNA5S16
+RNA5S17
+RCL1
+putative exonuclease GOR
+putative exonuclease GOR
+MPHOSPH10
+AK6
+POP7
+periodic tryptophan protein 2 homolog
+EMG1
+NXF1
+NOP56
+RPP30
+RPP38
+TBL3
+RNA18SN1
+RNA5-8SN1
+RNA28SN1
+POP4
+RPP40
+UTP14A
+WDR3
+POP1
+SNORD3F
+SNORD3G
+SNORD3J
+SNORD3I
+SNORD3E
+SNORD3H
+SNORD3K
+RNA28SN4
+RNA18SN4
+RNA5-8SN4
+RNA18SN2
+RNA5-8SN2
+RNA28SN2
+RNA18SN3
+RNA5-8SN3
+RNA28SN3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+5S ribosomal RNA
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+small nucleolar RNA U3
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+5.8S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+18S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+28S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+5.8S ribosomal RNA
+WDR36
+RPP25L
+CSNK2A1
+CSNK2A2
+CSNK2B
+AFG2A
+DKC1
+FBL
+XRN2
+WDR43
+MDN1
+GTPBP4
+REXO2
+GNL3
+SNORD3B-1
+RRP7A
+CSNK2A3
+NOB1
+DROSHA
+NXT1
+GNL2
+FBLL1
+EIF6
+SNU13
+NVL
+NMD3
+FCF1
+UTP18
+SBDS
+POP5
+NOP58
+GAR1
+XRN1
+GNL3L
+RPP25
+HEATR1
+RBM28
+NAT10
+IMP3
+LSG1
+NOP10
+NHP2
+RIOK2
+UTP6
+NXT2
+NXF3
+NXF2
+REXO1
+PWP2
+RAN
+RMRP
+NOL6
+TCOF1
+NXF2B
+XPO1
+SNORD3A
+SNORD3B-2
+SNORD3C
+SNORD3D
+EFL1
+REXO5
+RIOK1
+WDR75
+UTP15
+UTP4
+IMP4
+UTP14C
+BMS1

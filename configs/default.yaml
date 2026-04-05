@@ -1,0 +1,18 @@
+data:
+  id_mapping: "id_mapping.csv"
+  ppi_edges: "data/9606.protein.links.v12.0.min700.txt"
+  embeddings:
+    sequence:
+      path: "aligned_out/sequence_aligned_512.npy"
+      use_aligned_index: true
+    structure:
+      path: "aligned_out/struct_aligned_512.npy"
+      use_aligned_index: true
+    network:
+      path: "aligned_out/network_aligned_512.npy"
+      use_aligned_index: true
+  aligned_index:
+    path: "aligned_out/aligned_index.tsv"
+    column: "string_net_ids"
+    sep: "	"
+  map_ppi_ids: false

@@ -1,0 +1,253 @@
+ISY1-RAB43
+PQBP1
+HNRNPCL4
+RNVU1-8
+ALYREF
+RNVU1-4
+RNVU1-14
+RNVU1-15
+RNVU1-20
+RNVU1-17
+RNU6-9
+RNVU1-3
+RNVU1-1
+RNU6-7
+RNVU1-6
+RNVU1-19
+RNU6-8
+SF3B4
+U2AF1L5
+SMNDC1
+BCAS2
+SF3A1
+RNU6-2
+PPIE
+PPIH
+CHERP
+SLU7
+PRPF8
+RNU2-63P
+USP39
+SRSF10
+TXNL4A
+TCERG1
+SRSF8
+SF3A3
+SF3B2
+SNRNP27
+LSM6
+DDX42
+U2AF2
+U6 spliceosomal RNA
+U4 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U4 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U4 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U1 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U1 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U1 spliceosomal RNA
+RNVU1-28
+RNVU1-31
+RNVU1-27
+RNVU1-26
+RNVU1-30
+U1 spliceosomal RNA
+U1 spliceosomal RNA
+U2 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U2 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U1 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U1 spliceosomal RNA
+U1 spliceosomal RNA
+U1 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U6 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U2 spliceosomal RNA
+U6 spliceosomal RNA
+HNRNPA1L2
+CCDC12
+ZMAT2
+DDX5
+DHX8
+DHX15
+U2AF1L4
+HNRNPA3
+CASC3
+PUF60
+NCBP2
+SNW1
+ACIN1
+SNRNP200
+U2SURP
+SF3B3
+SF3B1
+LSM5
+PRPF6
+FUS
+PRPF40B
+LSM4
+SYF2
+PRPF31
+RNU6-1
+RNU5F-1
+RNU5E-1
+RNU5D-1
+RNU5A-1
+RNU5B-1
+RNU4-2
+RNU4-1
+RNU2-2
+RNVU1-18
+RNVU1-7
+RNU1-3
+RNU1-2
+RNU1-1
+GPKOW
+LSM3
+RBMX
+PRPF19
+TRA2A
+HNRNPA1
+HNRNPC
+HNRNPK
+HNRNPU
+HSPA1A
+HSPA1B
+HSPA1L
+HSPA6
+HSPA8
+HNRNPCL1
+NCBP2L
+MAGOH
+HNRNPCL2
+HNRNPM
+NCBP1
+SNU13
+RBMXL1
+PCBP1
+CRNKL1
+CDC40
+CWC15
+RBMX2
+SF3B6
+PPIL1
+LSM7
+LSM8
+WBP11
+PLRG1
+CWC25
+MAGOHB
+PRPF38B
+PRPF40A
+RBM22
+YJU2
+CTNNBL1
+XAB2
+THOC2
+ISY1
+LSM2
+RBM25
+RNU1-4
+RNVU1-2A
+RNU2-1
+RP9
+SRSF1
+HNRNPA1L3
+SRSF2
+SRSF3
+SRSF4
+SRSF5
+SRSF6
+SRSF7
+TRA2B
+HNRNPCL3
+SNRNP70
+SNRPA
+SNRPA1
+SNRPB
+SNRPB2
+SNRPC
+SNRPD1
+SNRPD2
+SNRPD3
+SNRPE
+SNRPF
+SNRPG
+U2AF1
+SF1
+DDX39B
+THOC6
+SNIP1
+THOC7
+SF3A2
+SF3B5
+THOC3
+DHX16
+BUD13
+PHF5A
+PRPF38A
+RBM17
+PRPF18
+THOC5
+SRSF9
+BUD31
+SART1
+PRPF4
+PRPF3
+EFTUD2
+SNRNP40
+DDX23
+AQR
+EIF4A3
+DHX38
+DDX46
+CDC5L
+RBM8A
+THOC1

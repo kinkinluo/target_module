@@ -1,0 +1,46 @@
+[
+  {
+    "case": "446_protein",
+    "genes_total": 2959,
+    "mapped_genes": 2868,
+    "missing_genes": 91,
+    "duplicate_node_mappings": 8,
+    "subgraph_nodes": 2860,
+    "subgraph_edges": 759086,
+    "target_sizes": [
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "selected_k": 36,
+    "selected_metrics": {
+      "n_modules": 31,
+      "keep_ratio": 0.8611111111111112,
+      "median_size": 78.0,
+      "mean_size": 73.70967741935483,
+      "mean_score": 1.0435059175007624,
+      "mean_overlap": 0.14829848626074768,
+      "size_distance": 2.0
+    },
+    "selection_stage": "strict_0.90",
+    "metric_fraction": 0.9,
+    "relaxed_metric_fraction": 0.8,
+    "min_kept_modules": 5,
+    "full_network_median_module_size": 76.0,
+    "selection_rule": "search on pretrained embeddings; prefer candidates with enough kept modules, retain those close to best overlap and score, then pick the candidate whose kept-module median size is closest to the full-network median",
+    "final_outputs": {
+      "pretrained": {
+        "n_modules": 31,
+        "median_size": 78.0
+      },
+      "scratch": {
+        "n_modules": 28,
+        "median_size": 72.5
+      },
+      "scratch_best_corr": 0.9367891550064087
+    }
+  }
+]

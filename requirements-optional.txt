@@ -1,0 +1,4 @@
+python-igraph
+leidenalg
+networkx
+node2vec

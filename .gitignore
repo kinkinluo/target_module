@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter / OS
+.ipynb_checkpoints/
+.DS_Store
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Large local data not published
+data/9606.protein.links.v12.0 (1).txt
+aligned_out/*.npy
+aligned_out/*.npz
+
+# Generated outputs
+outputs/pathway_guided/
+outputs/pathway_guided_refactor/
+outputs/benchmark/
+outputs/baseline_comparison/
+outputs/baseline_comparison_pascalx/
+outputs/abl*/
+outputs/ablation_report_seed42/
+
+# Case-study generated artifacts
+pathway_guided_refactor/case_study/results*/
+pathway_guided_refactor/case_study/ms_only/
+pathway_guided_refactor/case_study/_run_selected_*/

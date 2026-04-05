@@ -1,0 +1,46 @@
+{
+  "446_504": {
+    "k": 34,
+    "n_modules": 29,
+    "keep_ratio": 0.8529411764705882,
+    "median_size": 72.0,
+    "mean_size": 71.89655172413794,
+    "mean_score": 1.0885662920618222,
+    "mean_overlap": 0.14861044944460583,
+    "size_distance": 4.0,
+    "case": "446_504"
+  },
+  "446_OCE": {
+    "k": 14,
+    "n_modules": 10,
+    "keep_ratio": 0.7142857142857143,
+    "median_size": 76.5,
+    "mean_size": 71.3,
+    "mean_score": 1.5862273124121269,
+    "mean_overlap": 0.17388736147404021,
+    "size_distance": 0.5,
+    "case": "446_OCE"
+  },
+  "MS": {
+    "k": 17,
+    "n_modules": 13,
+    "keep_ratio": 0.7647058823529411,
+    "median_size": 74.0,
+    "mean_size": 72.07692307692308,
+    "mean_score": 1.4436562939112203,
+    "mean_overlap": 0.10661014185041885,
+    "size_distance": 2.0,
+    "case": "MS"
+  },
+  "OCE": {
+    "k": 20,
+    "n_modules": 8,
+    "keep_ratio": 0.4,
+    "median_size": 77.5,
+    "mean_size": 72.75,
+    "mean_score": 1.407942942053255,
+    "mean_overlap": 0.1604989054371307,
+    "size_distance": 1.5,
+    "case": "OCE"
+  }
+}
